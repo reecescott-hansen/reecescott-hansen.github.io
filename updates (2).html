@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Updates — Reece Scott-Hansen</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .update-tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px auto 0;width:85%}
+    .update-tabs button{border:0;cursor:pointer;font:600 15px/1 inherit;font-family:inherit;padding:10px 18px;border-radius:999px;background:#fff;color:var(--navy);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+    .update-tabs button.active{background:var(--accent);color:#fff}
+    .update-tabs .tag{font-size:11px;margin-left:6px;opacity:.8}
+    .update-entry{display:none}.update-entry.show{display:block}
+    @media(max-width:600px){.update-tabs{width:92%}.update-tabs button{flex:1 1 40%}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <h1>Reece Scott-Hansen's Finance Journal</h1>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="stocks.html">Stock Analysis</a></li>
+          <li><a href="port.html">Portfolio</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="ai.html">AI &amp; Markets</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="hire.html">Hire Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="market-bar">
+    <a href="https://finance.yahoo.com/quote/%5EGSPC/" target="_blank" class="market-item">
+      <span class="market-name">S&amp;P 500</span>
+      <span class="market-price" id="mb-sp500-price">—</span>
+      <span class="up" id="mb-sp500-change">Loading...</span>
+    </a>
+    <a href="https://finance.yahoo.com/quote/%5EIXIC/" target="_blank" class="market-item">
+      <span class="market-name">Nasdaq</span>
+      <span class="market-price" id="mb-nasdaq-price">—</span>
+      <span class="up" id="mb-nasdaq-change">Loading...</span>
+    </a>
+    <a href="https://finance.yahoo.com/quote/%5EDJI/" target="_blank" class="market-item">
+      <span class="market-name">Dow Jones</span>
+      <span class="market-price" id="mb-dow-price">—</span>
+      <span class="up" id="mb-dow-change">Loading...</span>
+    </a>
+  </div>
+  <p class="market-label">Loading live data...</p>
+  <script src="market.js"></script>
+
+  <section id="updates">
+    <div class="container">
+      <div class="update-tabs" id="update-tabs"></div>
+
+      <!-- NOVEMBER 2026 -->
+      <div class="section-box update-entry" id="nov" data-label="Nov 2026">
+        <h3>November 2026 — Anthropic IPO &amp; the AI Trade</h3>
+        <p>
+          A lot happened since my August update. The headline is that Anthropic, maker of the Claude AI models,
+          went public on the Nasdaq on November 19. Read my full write-up on the
+          <a href="ai.html" style="color:var(--accent);font-weight:600;">AI &amp; Markets page</a>.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">🤖 Anthropic IPO</h4>
+        <p>
+          Priced at $83, opened at $111.50 and closed day one at $97.17 (about +17%), after trading above $115
+          early in the session. Reported valuation was around $1.5 trillion. Different outlets report slightly
+          different numbers for how much money the offering raised, so I am not quoting one.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">🚀 SpaceX (SPCX) Follow-Up</h4>
+        <p>
+          Since I last wrote, SpaceX has been volatile. In mid-November the stock moved on a Starship test flight
+          and comments from its CFO about AI plans, and some reports have it roughly 30% below its October high.
+          That is a good lesson: a famous IPO does not mean a straight line up.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">🚗 Tesla Cybercab</h4>
+        <p>
+          I said in August that I would watch Tesla's Cybercab rollout. I have not yet verified the latest launch
+          details, so I will do a proper Tesla update once I confirm them from reliable sources.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">📉 Market Pullback</h4>
+        <p>
+          Markets pulled back in mid-November, with the S&amp;P 500 around 7,324 on November 18. The live bar at the
+          top of this page shows where things stand right now.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">💡 Next</h4>
+        <p>
+          I want to research whether Anthropic or SpaceX belong in my mock portfolio, and compare how each IPO
+          traded in its first weeks. This journal is for learning, not investment advice.
+        </p>
+      </div>
+
+      <!-- AUGUST 2026 -->
+      <div class="section-box update-entry" id="aug" data-label="Aug 2026">
+        <h3>August 2026 — Back from Camp &amp; a Lot Has Changed</h3>
+
+        <p>
+          I spent seven weeks away at sleepaway camp this summer, which meant stepping completely away from the markets
+          for the longest stretch since I started this journal. Coming back and catching up on everything that happened
+          was a reminder of how fast things move in finance — and how important it is to stay informed. Here is my
+          breakdown of the biggest stories I came back to.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">🚀 SpaceX Goes Public — The Biggest IPO in History</h4>
+        <p>
+          The most significant market event of the summer was SpaceX completing its IPO on June 12, 2026 — the largest
+          initial public offering in history. The company priced its shares at $135 and raised approximately $75 billion,
+          listing on the Nasdaq under the ticker <strong>SPCX</strong>. On day one, shares closed at $160.95, a 19%
+          gain, valuing SpaceX at around $2.1 trillion. That is larger than Tesla.
+        </p>
+        <p>
+          What makes SpaceX uniquely interesting is that it is not just a space company — it is really a technology
+          and internet company. Starlink, its satellite internet division, accounted for about 61% of total revenue
+          in 2025 and now has over 10 million active customers across 160 countries. CEO Elon Musk has suggested
+          SpaceX could reach $1 trillion in annual revenue by 2030. As of today the stock trades around $137,
+          pulling back from highs above $220 earlier this summer. I am watching this one closely and considering
+          adding it to my mock portfolio.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">🚗 Tesla Cybercab — Robotaxi Is Almost Here</h4>
+        <p>
+          Tesla has been making major moves in autonomous vehicles while I was gone. The company has been running a
+          robotaxi service in Austin, Texas using modified Model Y vehicles, and just this week announced a dedicated
+          Cybercab launch event scheduled for September 3. The Cybercab is a fully autonomous two-seater with no
+          steering wheel and no brake pedals — designed from the ground up as a robotaxi. Tesla projects it will cost
+          under $30,000 and operate at roughly $0.20 per mile, far cheaper than Uber or Lyft.
+        </p>
+        <p>
+          This is a major moment for my TSLA position. If Tesla can scale autonomous driving, it changes the entire
+          business model. But there is real risk here too — competitor Waymo already has 220 million driverless miles
+          logged while Tesla is still in early stages. This is exactly why I gave Tesla only 3 stars in my analysis —
+          high upside, high uncertainty.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">📈 The Market — Record Highs, Then a Pullback</h4>
+        <p>
+          While I was away, the S&amp;P 500 had a strong run, hitting an all-time high above 7,800 on August 13 —
+          driven by stronger-than-expected corporate earnings and growing investor confidence. The index is up about
+          13.4% year-to-date, which is a solid year by any measure.
+        </p>
+        <p>
+          However, the market has pulled back this week due to rising Treasury yields and pressure on tech stocks,
+          which have shed over 3% in the last five days. This kind of volatility is a good reminder that even strong
+          bull markets have rough patches. My dad always talks about not panicking during pullbacks — and this is
+          exactly the kind of moment he means. Long-term investors use these dips as buying opportunities, not reasons
+          to sell.
+        </p>
+
+        <h4 style="color:var(--navy);margin:20px 0 10px;font-size:17px;">💡 What I'm Thinking About Next</h4>
+        <p>
+          Coming back from camp with fresh eyes, I have a few things I want to do over the next few months. First,
+          I want to research SpaceX seriously and decide whether to add SPCX to my mock portfolio — it is the kind
+          of high-conviction, long-term bet that aligns with how I think about investing. Second, I want to keep
+          watching Tesla through the Cybercab launch in September to see if the autonomous driving thesis actually
+          plays out. And third, I plan to start writing monthly stock analysis posts here more consistently, because
+          the best investors I study all have a journaling habit where they track their thinking over time.
+        </p>
+        <p>
+          This summer reminded me that stepping away from the noise is sometimes good — but staying curious and
+          coming back ready to learn is what actually compounds over time.
+        </p>
+      </div>
+
+      <!-- APRIL 2026 -->
+      <div class="section-box update-entry" id="apr" data-label="Apr 2026">
+        <h3>April 2026 — Building Out the Platform</h3>
+        <p>
+          Over the past few weeks, I continued building this website into a much larger project. What started as a
+          simple homepage has grown into a full multi-page finance platform with live stock prices, an interactive
+          portfolio tracker, stock analysis with clickable modal views, an investment tools suite, and a new About
+          and Hire Me page.
+        </p>
+        <p>
+          One of the biggest upgrades was wiring in the Finnhub API so that market data and stock prices load live
+          every time someone visits the site. The portfolio page now shows real-time gains and losses based on actual
+          current prices. I also built a stock screener, portfolio builder, P&amp;L calculator, and market news feed
+          — all available on the Tools page.
+        </p>
+        <p>
+          I also launched a freelance web design page where I am offering to build websites for local businesses.
+          My goal is to land my first real client before the end of junior year and turn this into an actual side
+          business — not just a school project.
+        </p>
+      </div>
+
+      <!-- MARCH 2026 -->
+      <div class="section-box update-entry" id="mar" data-label="Mar 2026">
+        <h3>March 2026 — Getting Started</h3>
+        <p>
+          This was the month I launched the first version of this website. I built it from scratch using HTML and
+          CSS skills I learned in Web Design class at Columbia Grammar. My initial goal was simple — create a space
+          where I could track the stocks I was researching and document what I was learning about investing.
+        </p>
+        <p>
+          In March I added the first six stock analysis cards, built the basic structure of the site including the
+          header, navigation bar, footer, and market snapshot ticker. It was my first time building a complete
+          multi-page website entirely on my own.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Reece Scott-Hansen '28 Finance Journal | Built with HTML and CSS</p>
+    </div>
+  </footer>
+
+<script>
+(function(){
+  var entries=[].slice.call(document.querySelectorAll('.update-entry'));
+  var bar=document.getElementById('update-tabs');
+  function show(id){
+    entries.forEach(function(e){e.classList.toggle('show',e.id===id)});
+    [].forEach.call(bar.children,function(b){b.classList.toggle('active',b.dataset.id===id)});
+    try{history.replaceState(null,'','#'+id)}catch(e){}
+  }
+  entries.forEach(function(e,i){
+    var b=document.createElement('button');
+    b.dataset.id=e.id;
+    b.innerHTML=e.dataset.label+(i===0?'<span class="tag">LATEST</span>':'');
+    b.onclick=function(){show(e.id)};
+    bar.appendChild(b);
+  });
+  var h=location.hash.slice(1);
+  show(entries.some(function(e){return e.id===h})?h:entries[0].id);
+})();
+</script>
+</body>
+</html>
